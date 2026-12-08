@@ -1,58 +1,58 @@
-
-<div align="center">
-
 # Larissa Soares Eler
 
-### Estudante de Análise e Desenvolvimento de Sistemas
+### Estudante de Análise e Desenvolvimento de Sistemas | Tecnologia e Soluções Digitais
 
-Tecnologia • Desenvolvimento • Soluções Digitais
-
-[LinkedIn](https://www.linkedin.com/in/larissa-soares-eler/) · [GitHub](https://github.com/Larissaeler)
-
-</div>
+<p align="left">
+  <a href="https://www.linkedin.com/in/larissa-soares-eler/">LinkedIn</a> •
+  <a href="https://github.com/Larissaeler">GitHub</a>
+</p>
 
 ---
 
 ## 👩‍💻 Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, interessada em tecnologia, desenvolvimento de sistemas e soluções digitais.
+Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER e estou construindo minha trajetória na área de tecnologia.
 
-Estou construindo minha trajetória na área por meio dos estudos, da prática e do desenvolvimento de projetos.
+Tenho experiência com rotinas administrativas, atendimento, processos de compras e pesquisa de preços. Essas experiências despertaram meu interesse pela relação entre tecnologia, negócios e otimização de processos.
 
-## 🚀 Tecnologias e conhecimentos
+Busco desenvolver minhas habilidades técnicas por meio dos estudos e de projetos práticos, transformando conhecimentos em soluções digitais.
 
-<div align="center">
+## 🛠️ Tecnologias e conhecimentos
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+**Em aprendizado e desenvolvimento:**
 
-</div>
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Lógica de programação
+- Banco de dados
+- Análise e modelagem de sistemas
 
 ## 📚 Atualmente estudando
 
-- Lógica de programação
 - Programação orientada a objetos
-- Banco de dados
 - Desenvolvimento web
-- Análise e modelagem de sistemas
+- Banco de dados relacionais
+- Engenharia de software
+- Análise e desenvolvimento de sistemas
 
 ## 💻 Projetos
 
-### AQUISIS
-Projeto em desenvolvimento voltado à área de compras públicas e tecnologia.
+### AQUISIS — Gestão de Compras Públicas
 
-*Em breve, mais detalhes e atualizações.*
+Projeto em desenvolvimento voltado à organização e gestão de processos de compras públicas.
+
+A proposta é explorar como a tecnologia pode contribuir para otimizar rotinas, organizar informações e facilitar processos administrativos.
+
+*Em breve, mais detalhes sobre o projeto.*
 
 ## 🎯 Objetivo profissional
 
-Desenvolver minhas habilidades técnicas, adquirir experiência prática e construir uma carreira na área de tecnologia, participando de projetos e criando soluções que gerem valor.
+Construir uma carreira na área de tecnologia, desenvolver soluções digitais, adquirir experiência prática e participar de projetos que conectem tecnologia, negócios e inovação.
 
 ---
 
-<div align="center">
-
-**Sempre aprendendo. Sempre evoluindo.**
-
-</div>
+<p align="center">
+  Sempre aprendendo, desenvolvendo e evoluindo. 🚀
+</p>
