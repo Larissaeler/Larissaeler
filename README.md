@@ -1,16 +1,11 @@
+Larissa Soares Eler
 
-<div align="center">
-
-# Larissa Soares Eler
-
-### Estudante de Análise e Desenvolvimento de Sistemas | Tecnologia e Soluções Digitais
+Estudante de Análise e Desenvolvimento de Sistemas | Tecnologia e Soluções Digitais
 
 <p align="left">
   <a href="https://www.linkedin.com/in/larissa-soares-eler/">LinkedIn</a> •
   <a href="https://github.com/Larissaeler">GitHub</a>
 </p>
-
----
 
 ## 👩‍💻 Sobre mim
 
