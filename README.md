@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá! Eu sou a Larissa Soares Eler 👋
 
-<!--
-**Larissaeler/Larissaeler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
 
-Here are some ideas to get you started:
+💻 Tenho interesse em tecnologia, desenvolvimento de sistemas, análise de dados e soluções digitais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 Atualmente, estou desenvolvendo meus conhecimentos em programação, banco de dados, desenvolvimento web e tecnologia da informação.
+
+🚀 Busco aprender continuamente, desenvolver projetos práticos e transformar conhecimentos em soluções.
+
+### 🛠️ Tecnologias e conhecimentos
+
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Lógica de programação
+- Banco de dados
+
+### 🎯 Objetivo
+
+Construir minha carreira na área de tecnologia, adquirir experiência prática e participar de projetos que contribuam para meu crescimento profissional.
+
+### 📫 Contato
+
+- LinkedIn: [Meu perfil](https://www.linkedin.com/in/larissa-soares-eler/)
