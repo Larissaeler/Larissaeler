@@ -1,6 +1,6 @@
 # Larissa Soares Eler
 
-### Estudante de Análise e Desenvolvimento de Sistemas | Tecnologia e Soluções Digitais
+### Estudante de Análise e Desenvolvimento de Sistemas | Tecnologia, Negócios e Processos
 
 <p align="left">
   <a href="https://www.linkedin.com/in/larissa-soares-eler/">LinkedIn</a> •
@@ -11,15 +11,13 @@
 
 ## 👩‍💻 Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER e estou construindo minha trajetória na área de tecnologia.
+Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER e estou construindo minha trajetória profissional nas áreas de tecnologia, negócios e gestão de processos.
 
-Tenho experiência com rotinas administrativas, atendimento, processos de compras e pesquisa de preços. Essas experiências despertaram meu interesse pela relação entre tecnologia, negócios e otimização de processos.
+Tenho experiência com rotinas administrativas, atendimento, compras, pesquisa e análise de preços, organização de documentos e apoio a processos.
 
-Busco desenvolver minhas habilidades técnicas por meio dos estudos e de projetos práticos, transformando conhecimentos em soluções digitais.
+Meu interesse está na conexão entre tecnologia e negócios, buscando desenvolver soluções, otimizar atividades e contribuir para diferentes ambientes profissionais, incluindo o setor público e financeiro.
 
-## 🛠️ Tecnologias e conhecimentos
-
-**Em aprendizado e desenvolvimento:**
+## 🛠️ Conhecimentos e tecnologias
 
 - HTML
 - CSS
@@ -28,6 +26,9 @@ Busco desenvolver minhas habilidades técnicas por meio dos estudos e de projeto
 - Lógica de programação
 - Banco de dados
 - Análise e modelagem de sistemas
+- Microsoft Excel
+- Rotinas administrativas
+- Pesquisa de preços e processos de compras
 
 ## 📚 Atualmente estudando
 
@@ -37,22 +38,28 @@ Busco desenvolver minhas habilidades técnicas por meio dos estudos e de projeto
 - Engenharia de software
 - Análise e desenvolvimento de sistemas
 
-## 💻 Projetos
+## 💼 Experiência e interesses
+
+- Tecnologia da Informação e desenvolvimento de sistemas
+- Administração e processos organizacionais
+- Compras públicas e pesquisa de preços
+- Setor bancário e serviços financeiros
+- Operações e atendimento
+
+## 🚀 Projetos
 
 ### AQUISIS — Gestão de Compras Públicas
 
-Projeto em desenvolvimento voltado à organização e gestão de processos de compras públicas.
+Projeto em desenvolvimento que busca unir tecnologia e processos administrativos para apoiar a organização e a gestão de compras públicas.
 
-A proposta é explorar como a tecnologia pode contribuir para otimizar rotinas, organizar informações e facilitar processos administrativos.
-
-*Em breve, mais detalhes sobre o projeto.*
+*Em breve, mais detalhes sobre o desenvolvimento e as funcionalidades.*
 
 ## 🎯 Objetivo profissional
 
-Construir uma carreira na área de tecnologia, desenvolver soluções digitais, adquirir experiência prática e participar de projetos que conectem tecnologia, negócios e inovação.
+Desenvolver minha carreira, ampliar meus conhecimentos e adquirir experiência em ambientes que valorizem tecnologia, organização, inovação e desenvolvimento profissional.
 
 ---
 
 <p align="center">
-  Sempre aprendendo, desenvolvendo e evoluindo. 🚀
+  Aprendendo, construindo e evoluindo a cada projeto. 🚀
 </p>
