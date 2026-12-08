@@ -11,14 +11,17 @@
 
 ## 👩‍💻 Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER e estou construindo minha trajetória profissional nas áreas de tecnologia, negócios e gestão de processos.
+Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER, com interesse em tecnologia, negócios, gestão e desenvolvimento de soluções.
 
-Tenho experiência com rotinas administrativas, atendimento, compras, pesquisa e análise de preços, organização de documentos e apoio a processos.
+Tenho experiência profissional com rotinas administrativas, atendimento, processos de compras, pesquisa de preços, organização de documentos e suporte às atividades operacionais.
 
-Meu interesse está na conexão entre tecnologia e negócios, buscando desenvolver soluções, otimizar atividades e contribuir para diferentes ambientes profissionais, incluindo o setor público e financeiro.
+Minha trajetória reúne conhecimentos administrativos e interesse por tecnologia, permitindo explorar diferentes formas de organização, análise e otimização de processos.
+
+Busco constantemente ampliar meus conhecimentos, desenvolver habilidades técnicas e participar de projetos que contribuam para meu crescimento profissional.
 
 ## 🛠️ Conhecimentos e tecnologias
 
+**Tecnologia e desenvolvimento**
 - HTML
 - CSS
 - JavaScript
@@ -26,40 +29,47 @@ Meu interesse está na conexão entre tecnologia e negócios, buscando desenvolv
 - Lógica de programação
 - Banco de dados
 - Análise e modelagem de sistemas
+
+**Ferramentas e processos**
 - Microsoft Excel
 - Rotinas administrativas
-- Pesquisa de preços e processos de compras
+- Pesquisa e análise de preços
+- Organização de documentos
+- Processos de compras
 
-## 📚 Atualmente estudando
+## 📚 Formação e estudos
 
+**Análise e Desenvolvimento de Sistemas — UNINTER**
+
+Em andamento | Previsão de conclusão: outubro de 2028.
+
+Atualmente, desenvolvendo conhecimentos em:
 - Programação orientada a objetos
 - Desenvolvimento web
 - Banco de dados relacionais
 - Engenharia de software
-- Análise e desenvolvimento de sistemas
+- Análise e modelagem de sistemas
 
-## 💼 Experiência e interesses
+## 💼 Áreas de interesse
 
-- Tecnologia da Informação e desenvolvimento de sistemas
-- Administração e processos organizacionais
-- Compras públicas e pesquisa de preços
-- Setor bancário e serviços financeiros
-- Operações e atendimento
+- **Tecnologia da Informação:** desenvolvimento de sistemas, suporte técnico e análise de sistemas.
+- **Setor financeiro:** operações bancárias, atendimento e serviços financeiros.
+- **Setor público e administrativo:** gestão de processos, compras públicas e atividades operacionais.
 
 ## 🚀 Projetos
 
 ### AQUISIS — Gestão de Compras Públicas
 
-Projeto em desenvolvimento que busca unir tecnologia e processos administrativos para apoiar a organização e a gestão de compras públicas.
+Projeto em desenvolvimento que conecta tecnologia e processos administrativos, com a proposta de apoiar a organização e a gestão de compras públicas.
 
-*Em breve, mais detalhes sobre o desenvolvimento e as funcionalidades.*
+Em breve, serão apresentados mais detalhes sobre suas funcionalidades, estrutura e evolução.
 
 ## 🎯 Objetivo profissional
 
-Desenvolver minha carreira, ampliar meus conhecimentos e adquirir experiência em ambientes que valorizem tecnologia, organização, inovação e desenvolvimento profissional.
+Construir uma trajetória profissional sólida, unindo tecnologia, organização e visão de negócios. Busco oportunidades que permitam aplicar meus conhecimentos, adquirir experiência prática e contribuir para o desenvolvimento de soluções e processos.
 
 ---
 
 <p align="center">
-  Aprendendo, construindo e evoluindo a cada projeto. 🚀
+  <strong>Aprendendo, desenvolvendo e evoluindo a cada projeto. 🚀</strong>
 </p>
