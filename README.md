@@ -1,4 +1,4 @@
-# Olá! Eu sou a Larissa Soares Eler 👋
+# Olá! Eu sou a Larissa Soares Eler 
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
 
