@@ -17,7 +17,7 @@ Tecnologia • Desenvolvimento • Soluções Digitais
 
 Sou estudante de Análise e Desenvolvimento de Sistemas, interessada em tecnologia, desenvolvimento de sistemas e soluções digitais.
 
-Estou construindo minha jornada na área de tecnologia por meio dos estudos, da prática e do desenvolvimento de projetos.
+Estou construindo minha trajetória na área por meio dos estudos, da prática e do desenvolvimento de projetos.
 
 ## 🚀 Tecnologias e conhecimentos
 
@@ -32,19 +32,22 @@ Estou construindo minha jornada na área de tecnologia por meio dos estudos, da 
 
 ## 📚 Atualmente estudando
 
-- Análise e Desenvolvimento de Sistemas
 - Lógica de programação
+- Programação orientada a objetos
 - Banco de dados
 - Desenvolvimento web
-- Análise de sistemas
+- Análise e modelagem de sistemas
 
-## 💡 Projetos
+## 💻 Projetos
 
-Em breve, novos projetos acadêmicos e pessoais serão apresentados aqui.
+### AQUISIS
+Projeto em desenvolvimento voltado à área de compras públicas e tecnologia.
 
-## 🎯 Objetivo
+*Em breve, mais detalhes e atualizações.*
 
-Desenvolver minhas habilidades técnicas, adquirir experiência prática e construir uma carreira na área de tecnologia.
+## 🎯 Objetivo profissional
+
+Desenvolver minhas habilidades técnicas, adquirir experiência prática e construir uma carreira na área de tecnologia, participando de projetos e criando soluções que gerem valor.
 
 ---
 
@@ -53,4 +56,3 @@ Desenvolver minhas habilidades técnicas, adquirir experiência prática e const
 **Sempre aprendendo. Sempre evoluindo.**
 
 </div>
-
