@@ -1,75 +1,69 @@
 # Larissa Soares Eler
 
-### Estudante de Análise e Desenvolvimento de Sistemas | Tecnologia, Negócios e Processos
+### Estudante de Análise e Desenvolvimento de Sistemas | Tecnologia, Processos e Negócios
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/larissa-soares-eler/">LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/larissa-soares-eler/">LinkedIn</a> ·
   <a href="https://github.com/Larissaeler">GitHub</a>
 </p>
 
 ---
 
-## 👩‍💻 Sobre mim
+## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER, com interesse em tecnologia, negócios, gestão e desenvolvimento de soluções.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na UNINTER** e tenho interesse em tecnologia, desenvolvimento de sistemas e melhoria de processos.
 
-Tenho experiência profissional com rotinas administrativas, atendimento, processos de compras, pesquisa de preços, organização de documentos e suporte às atividades operacionais.
+Minha experiência profissional reúne atividades administrativas e de apoio a compras públicas, incluindo pesquisa e análise de preços, organização de documentos e acompanhamento de processos. Essa vivência fortaleceu minha capacidade de organização, atenção aos detalhes e compreensão de rotinas operacionais.
 
-Minha trajetória reúne conhecimentos administrativos e interesse por tecnologia, permitindo explorar diferentes formas de organização, análise e otimização de processos.
+Atualmente, busco ampliar meus conhecimentos técnicos e transformar o que aprendo em projetos práticos, conectando tecnologia às necessidades reais de pessoas e organizações.
 
-Busco constantemente ampliar meus conhecimentos, desenvolver habilidades técnicas e participar de projetos que contribuam para meu crescimento profissional.
+## Conhecimentos em desenvolvimento
 
-## 🛠️ Conhecimentos e tecnologias
-
-**Tecnologia e desenvolvimento**
-- HTML
-- CSS
+**Tecnologia**
+- HTML e CSS
 - JavaScript
-- SQL
+- SQL e fundamentos de banco de dados
 - Lógica de programação
-- Banco de dados
 - Análise e modelagem de sistemas
 
 **Ferramentas e processos**
 - Microsoft Excel
-- Rotinas administrativas
 - Pesquisa e análise de preços
-- Organização de documentos
-- Processos de compras
+- Compras públicas
+- Rotinas administrativas
+- Organização e análise de documentos
 
-## 📚 Formação e estudos
+> Os conhecimentos técnicos estão em desenvolvimento contínuo, por meio da graduação e de estudos práticos.
 
-**Análise e Desenvolvimento de Sistemas — UNINTER**
+## Formação
 
-Em andamento | Previsão de conclusão: outubro de 2028.
+**Tecnólogo em Análise e Desenvolvimento de Sistemas — UNINTER**
 
-Atualmente, desenvolvendo conhecimentos em:
-- Programação orientada a objetos
-- Desenvolvimento web
-- Banco de dados relacionais
-- Engenharia de software
-- Análise e modelagem de sistemas
+Abril de 2026 – Outubro de 2028 (previsão)
 
-## 💼 Áreas de interesse
+Estudos em programação, desenvolvimento web, banco de dados, análise de sistemas e engenharia de software.
 
-- **Tecnologia da Informação:** desenvolvimento de sistemas, suporte técnico e análise de sistemas.
-- **Setor financeiro:** operações bancárias, atendimento e serviços financeiros.
-- **Setor público e administrativo:** gestão de processos, compras públicas e atividades operacionais.
-
-## 🚀 Projetos
+## Projeto em destaque
 
 ### AQUISIS — Gestão de Compras Públicas
 
-Projeto em desenvolvimento que conecta tecnologia e processos administrativos, com a proposta de apoiar a organização e a gestão de compras públicas.
+Projeto pessoal em desenvolvimento, com foco na organização de informações e no apoio a processos de compras públicas. A proposta é unir conhecimentos de tecnologia e experiência com rotinas administrativas para explorar soluções digitais aplicadas a esse contexto.
 
-Em breve, serão apresentados mais detalhes sobre suas funcionalidades, estrutura e evolução.
+**Status:** protótipo em desenvolvimento. Funcionalidades e integrações ainda estão em evolução.
 
-## 🎯 Objetivo profissional
+## Áreas de interesse
 
-Construir uma trajetória profissional sólida, unindo tecnologia, organização e visão de negócios. Busco oportunidades que permitam aplicar meus conhecimentos, adquirir experiência prática e contribuir para o desenvolvimento de soluções e processos.
+- Desenvolvimento e análise de sistemas
+- Suporte e tecnologia da informação
+- Operações e serviços financeiros
+- Processos administrativos e compras públicas
+
+## Objetivo
+
+Busco oportunidades de estágio e posições de nível inicial que me permitam aprender na prática, contribuir com organização e análise de processos e desenvolver minha carreira na interseção entre tecnologia, negócios e operações.
 
 ---
 
 <p align="center">
-  <strong>Aprendendo, desenvolvendo e evoluindo a cada projeto. 🚀</strong>
+  <em>Aprendizado contínuo, prática e evolução.</em>
 </p>
